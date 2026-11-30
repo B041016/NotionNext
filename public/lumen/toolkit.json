@@ -1,0 +1,110 @@
+[
+  {
+    "group": "开发与调试",
+    "name": "GitHub",
+    "url": "https://github.com/",
+    "desc": "代码托管、版本管理与开源项目"
+  },
+  {
+    "group": "开发与调试",
+    "name": "CodePen",
+    "url": "https://codepen.io/",
+    "desc": "在线编写和预览前端代码"
+  },
+  {
+    "group": "开发与调试",
+    "name": "JSON Crack",
+    "url": "https://jsoncrack.com/",
+    "desc": "将 JSON 数据转换成可视化结构"
+  },
+  {
+    "group": "开发与调试",
+    "name": "CyberChef",
+    "url": "https://gchq.github.io/CyberChef/",
+    "desc": "编码、解码与数据格式转换"
+  },
+  {
+    "group": "设计与创作",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "desc": "手绘风格白板与流程图"
+  },
+  {
+    "group": "设计与创作",
+    "name": "Coolors",
+    "url": "https://coolors.co/",
+    "desc": "快速生成和整理配色方案"
+  },
+  {
+    "group": "设计与创作",
+    "name": "Squoosh",
+    "url": "https://squoosh.app/",
+    "desc": "浏览器内压缩和转换图片"
+  },
+  {
+    "group": "设计与创作",
+    "name": "Photopea",
+    "url": "https://www.photopea.com/",
+    "desc": "在线图像编辑"
+  },
+  {
+    "group": "写作与知识",
+    "name": "Notion",
+    "url": "https://www.notion.so/",
+    "desc": "笔记、数据库与个人知识管理"
+  },
+  {
+    "group": "写作与知识",
+    "name": "Overleaf",
+    "url": "https://www.overleaf.com/",
+    "desc": "在线 LaTeX 编辑与协作"
+  },
+  {
+    "group": "写作与知识",
+    "name": "Markdown Live Preview",
+    "url": "https://markdownlivepreview.com/",
+    "desc": "实时预览 Markdown 文档"
+  },
+  {
+    "group": "学习与探索",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/zh-CN/",
+    "desc": "Web 技术参考资料"
+  },
+  {
+    "group": "学习与探索",
+    "name": "WolframAlpha",
+    "url": "https://www.wolframalpha.com/",
+    "desc": "计算与知识查询"
+  },
+  {
+    "group": "学习与探索",
+    "name": "Desmos",
+    "url": "https://www.desmos.com/calculator",
+    "desc": "交互式图形计算器"
+  },
+  {
+    "group": "站点与效率",
+    "name": "PageSpeed Insights",
+    "url": "https://pagespeed.web.dev/",
+    "desc": "分析网页性能与优化建议"
+  },
+  {
+    "group": "站点与效率",
+    "name": "Can I Use",
+    "url": "https://caniuse.com/",
+    "desc": "查询浏览器功能兼容性"
+  },
+  {
+    "group": "站点与效率",
+    "name": "Netlify",
+    "url": "https://www.netlify.com/",
+    "desc": "网站构建与部署"
+  },
+  {
+    "group": "站点与效率",
+    "name": "NotionNext",
+    "url": "https://github.com/notionnext-org/NotionNext",
+    "desc": "基于 Notion 的网站开源项目"
+  }
+]

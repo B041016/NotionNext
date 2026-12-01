@@ -12,6 +12,22 @@ export default function ToolsPage(props){
 export async function getStaticProps({locale}){
  const data=await fetchGlobalAllData({from:'personal-tools',locale,requireAvailableData:true})
  const {siteInfo,NOTION_CONFIG,tagOptions}=data
+ console.log('[Toolkit Debug]', JSON.stringify({
+  total: data.allPages?.length || 0,
+  candidates: (data.allPages || [])
+    .filter(p =>
+      p.title === 'Toolkit' ||
+      p.type === 'Tool' ||
+      p.slug === 'toolkit'
+    )
+    .map(p => ({
+      title: p.title,
+      type: p.type,
+      status: p.status,
+      slug: p.slug,
+      protected: Boolean(p.password)
+    }))
+}))
  const matches=(data.allPages||[]).filter(p=>p.type==='Tool'&&p.status==='Published'&&!p.password&&String(p.slug||'').replace(/^\/+|\/+$/g,'')==='toolkit')
  let personalTools=[],toolWarning=''
  if(matches.length===1){

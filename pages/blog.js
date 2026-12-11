@@ -2,7 +2,7 @@ import BLOG from '@/blog.config'
 import {siteConfig} from '@/lib/config'
 import {fetchGlobalAllData} from '@/lib/db/SiteDataApi'
 import {DynamicLayout} from '@/themes/theme'
-import {publicPosts} from '@/themes/personal/data.mjs'
+import {publicPosts} from '@/themes/lumen/data.mjs'
 export default function BlogPage(props){
  return <DynamicLayout theme={siteConfig('THEME',BLOG.THEME,props.NOTION_CONFIG)} layoutName="LayoutBlog" {...props}/>
 }

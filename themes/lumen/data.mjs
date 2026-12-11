@@ -22,12 +22,19 @@ export function publicPosts(items) {
   return (Array.isArray(items) ? items : []).filter(p => p?.type === 'Post' && p.status === 'Published' && !p.password && p.title)
     .map(p => ({
       id:String(p.id || p.slug || p.href || p.title), title:String(p.title), href:postHref(p),
-      date:dayKey(p), tags:tagNames(p), summary:text(p.summary)
+      date:dayKey(p), tags:tagNames(p), category:text(p.category).trim(), summary:text(p.summary)
     })).sort((a,b)=>b.date.localeCompare(a.date))
 }
-export function matchPosts(posts,tags,q) {
+export function categoryCounts(posts) {
+  const counts = new Map()
+  for (const {category} of posts) {
+    if (category) counts.set(category, (counts.get(category) || 0) + 1)
+  }
+  return [...counts].sort(([a], [b]) => a.localeCompare(b, 'zh-CN'))
+}
+export function matchPosts(posts,tags,q,category='') {
   const query=String(q||'').trim().toLowerCase()
-  return posts.filter(p => tags.every(t=>p.tags.includes(t)) && [p.title,p.summary,...p.tags].join(' ').toLowerCase().includes(query))
+  return posts.filter(p => (!category || p.category === category) && tags.every(t=>p.tags.includes(t)) && [p.title,p.summary,p.category,...p.tags].join(' ').toLowerCase().includes(query))
 }
 export function monthCells(year,month) {
   const start=(new Date(year,month,1).getDay()+6)%7
